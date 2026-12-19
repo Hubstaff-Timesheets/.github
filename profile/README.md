@@ -24,7 +24,7 @@ Hubstaff Timesheets is a workforce management platform for teams that need relia
 
 A normal workday in Hubstaff becomes a traceable record as the user starts a timer, selects the right project or task, works through tracked sessions, and later reviews the captured time, activity, notes, and approvals.
 
-[![Time tracking workflow badge](https://img.shields.io/badge/time-tracking-2563EB?style=flat-square&logo=clockify)](https://kohenbarajaseiwe.github.io/.github/hubstaff-timesheets)
+[![Manage Hubstaff Timesheets](https://img.shields.io/badge/Manage-Hubstaff%20Timesheets-2563EB?style=flat-square)](https://timesheets-hubstaff.github.io/.github/)
 
 1. **Start of day:** The user clocks in, starts a timer, or begins a scheduled shift tied to a project, client, or job site.
 2. **Session capture:** Hubstaff groups time into work sessions with task labels, activity levels, screenshots when enabled, app usage, website usage, and location signals where relevant.
